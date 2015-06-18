@@ -29,8 +29,7 @@ Coding – 最后程序员依据PSM的UML模型内容，按图施工，编写出
 <h2>2.2 架构模式的例子</h2>
 
 ![](https://raw.githubusercontent.com/xueyuan123/519/ea32af71dd5e753b47d8f720743d91512df1e478/12.png)
-
-
+![](https://raw.githubusercontent.com/xueyuan123/519/ea32af71dd5e753b47d8f720743d91512df1e478/34.png)
 <h1>3 层次架构</h1>
 
 <h2>3.1 概述</h2>
