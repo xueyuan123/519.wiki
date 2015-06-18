@@ -5,15 +5,13 @@
     MDA所提出的解决方案是将企业及应用系统与实现技术平台分离，且以统一建模语言UML来表达与平台无关的PIM(Platform Independent Model)，然后再设计出适用于特定平台的模型PSM（Platform Specific Model）。如此一来，因为分隔且封装了企业与技术两方面的变化，所以降低了两者的牵动。
 
 1.2 发展现状
-
-     模型驱动架构进行开发的过程可以分为四个阶段：
+    模型驱动架构进行开发的过程可以分为四个阶段：
 CIM（Computation Independent Model）- 聚焦于系统环境及需求，但不涉及系统内部的结构与运作细节。
 PIM（Platform Independent Model）- 聚焦于系统内部细节，但不涉及实现系统得具体平台。
 PSM（Platform Specific Model）- 聚焦于系统落实于特定具体平台的细节，如EJB，J2EE或.NET都是一种具体平台。
 Coding – 最后程序员依据PSM的UML模型内容，按图施工，编写出适用于特定具体平台的代码。
 
 1.3 MDA的优势
-
      MDA的优势大致可以总结出一下几点：
 1.提高了生产效率
 2.提高了可重用性
